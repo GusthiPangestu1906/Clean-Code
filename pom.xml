@@ -9,6 +9,6 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
     <build>
-        <sourceDirectory>Latihan_Bloaters_Java/src</sourceDirectory>
+        <sourceDirectory>03-bloaters/src</sourceDirectory>
     </build>
 </project>
