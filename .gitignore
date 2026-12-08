@@ -1,0 +1,16 @@
+# Compiled output & build directories
+out/
+target/
+*.class
+
+# Archives & personal submission files
+*.zip
+*3124600098*
+*Gusthi Pangestu*
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
