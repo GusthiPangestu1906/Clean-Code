@@ -1,6 +1,16 @@
-# Java Code Smells & Refactoring
+# Clean Code & OOP Java
 
-Kumpulan studi kasus dan implementasi refactoring di Java untuk 5 kategori *code smell*:
+Kumpulan proyek pembelajaran **Object-Oriented Programming (OOP)** dan **Clean Code Refactoring** menggunakan Java.
+
+## 1. Fundamental OOP (`OOP_Review/`)
+Proyek review konsep dasar OOP di Java (Encapsulation, Inheritance, Polymorphism) menggunakan studi kasus akun bank (`AkunBank`, `AkunTabungan`, `AkunGiro`).
+
+## 2. Studi Kasus Sistem Kasir (`belajar-oop-kasir/`)
+Penerapan *clean code refactoring* pada sistem kasir berbasis OOP:
+- `01-sebelum-refactoring/` — kode awal sebelum refactoring
+- `02-sesudah-refactoring/` — hasil refactoring (pemisahan interface pembayaran, kalkulasi, dan item)
+
+## 3. Latihan Refactoring 5 Kategori Code Smell
 
 1. **Bloaters** (`Latihan_Bloaters_Java/`)
    - *Long Method*, *Primitive Obsession*, *Long Parameter List*, *Data Clumps*
@@ -18,7 +28,7 @@ Kumpulan studi kasus dan implementasi refactoring di Java untuk 5 kategori *code
    - *Comments*, *Duplicate Code*, *Lazy Class*, *Data Class*, *Dead Code*, *Speculative Generality*
    - Class diagram: [diagrams/dispensables-class-diagram.png](diagrams/dispensables-class-diagram.png)
 
-## Cara Menjalankan
+## Cara Menjalankan (Latihan Code Smells)
 
 Kompilasi dan jalankan salah satu modul (membutuhkan Java 17+):
 
